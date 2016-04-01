@@ -1,5 +1,6 @@
 
 Retrospectives
+
 1. Top 5 agile Retrospective
  -	Offer people the chance to resolve their 5 top problems
  -	Groups offer multiple solutions to problems
